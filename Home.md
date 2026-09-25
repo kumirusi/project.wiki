@@ -1,6 +1,8 @@
 Лабораторная работа посвящена инициации программного проекта: генерации и оценке трёх идей, выбору лучшей и её оформлению в GitHub Wiki с концепцией, уставом, экономикой и реестром заинтересованных сторон.
 
-**Документация по Wiki**: https://docs.github.com/en/communities/documentingyour-project-with-wikis/about-wikis
+**Документация по Wiki**: 
+
+https://docs.github.com/en/communities/documentingyour-project-with-wikis/about-wikis
 
 Home - корневая страница вики с кратким описанием лабораторной работы, навигацией по остальным страницам и списком участников.
 - https://docs.github.com/en/communities/documentingyour-project-with-wikis/about-wikis
@@ -17,4 +19,4 @@ Evaluation — таблица оценок трёх идей от трёх эк�
 Stakeholders — реестр заинтересованных сторон (5–7 участников) с ролями, влиянием, стратегией работы и матрицей интерес/влияние.
 -  https://github.com/kumirusi/project/wiki/Stakeholders
 
-Список участников: Паничева, Кокшаров, Глазырин
+**Список участников:** Паничева, Кокшаров, Глазырин
