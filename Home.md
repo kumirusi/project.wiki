@@ -2,5 +2,6 @@
 
 ## Документация по Wiki: https://docs.github.com/en/communities/documentingyour-project-with-wikis/about-wikis
 Concept: https://github.com/kumirusi/project/wiki/Concept
+Evaluation
 
 Список участников: Паничева, Кокшаров, Глазырин
