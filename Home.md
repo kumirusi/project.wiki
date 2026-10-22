@@ -20,4 +20,10 @@ Ideas - три независимые идеи проекта с описани�
 Stakeholders — реестр заинтересованных сторон (5–7 участников) с ролями, влиянием, стратегией работы и матрицей интерес/влияние:
 -  https://github.com/kumirusi/project/wiki/Stakeholders
 
+Development - 
+https://github.com/kumirusi/project/wiki/Development
+
+Team - 
+https://github.com/kumirusi/project/wiki/Team
+
 **Список участников:** Паничева, Кокшаров, Глазырин
