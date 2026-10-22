@@ -20,10 +20,10 @@ Ideas - три независимые идеи проекта с описани�
 Stakeholders — реестр заинтересованных сторон (5–7 участников) с ролями, влиянием, стратегией работы и матрицей интерес/влияние:
 -  https://github.com/kumirusi/project/wiki/Stakeholders
 
-Development - 
+Development - описание процесса разработки:
 https://github.com/kumirusi/project/wiki/Development
 
-Team - 
-https://github.com/kumirusi/project/wiki/Team
+Team - RACI-матрица распределения ответственности, краткие должностные инструкции для каждого участника и описание зон их ответственности:
+- https://github.com/kumirusi/project/wiki/Team
 
 **Список участников:** Паничева, Кокшаров, Глазырин
