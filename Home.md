@@ -32,4 +32,7 @@ Requirements - описание функциональных требовани�
 Non‐functional‐requirements - описание нефункциональных требований:
 - https://github.com/kumirusi/project/wiki/Non‐functional‐requirements
 
+Architecture - картинка HLD:
+- https://github.com/kumirusi/project/wiki/Architecture
+
 **Список участников:** Паничева, Кокшаров, Глазырин
