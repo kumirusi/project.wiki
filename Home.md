@@ -26,4 +26,10 @@ https://github.com/kumirusi/project/wiki/Development
 Team - RACI-матрица распределения ответственности, краткие должностные инструкции для каждого участника и описание зон их ответственности:
 - https://github.com/kumirusi/project/wiki/Team
 
+Requirements - описание функциональных требований:
+- https://github.com/kumirusi/project/wiki/Requirements
+
+Non‐functional‐requirements - описание нефункциональных требований:
+- https://github.com/kumirusi/project/wiki/Non‐functional‐requirements
+
 **Список участников:** Паничева, Кокшаров, Глазырин
