@@ -35,10 +35,10 @@ Non‐functional‐requirements - описание нефункциональн�
 Architecture - картинка HLD:
 - https://github.com/kumirusi/project/wiki/Architecture
 
-WBS - структурная декомпозиция проекта
+WBS - структурная декомпозиция проекта:
 - https://github.com/kumirusi/project/wiki/WBS
 
-Estimation - оценка задач
+Estimation - оценка задач:
 - https://github.com/kumirusi/project/wiki/Estimation
 
 **Список участников:** Паничева, Кокшаров, Глазырин
