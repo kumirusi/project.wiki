@@ -38,4 +38,7 @@ Architecture - картинка HLD:
 WBS - структурная декомпозиция проекта
 - https://github.com/kumirusi/project/wiki/WBS
 
+Estimation - оценка задач
+- https://github.com/kumirusi/project/wiki/Estimation
+
 **Список участников:** Паничева, Кокшаров, Глазырин
