@@ -60,7 +60,7 @@ FF для параллельных задач = 4 дня
 ## Ссылки на: 
 
 GitHub Project
-- https://github.com/users/kumirusi/projects
+- https://github.com/users/kumirusi/projects/4
 
 Задачи CPM
 
