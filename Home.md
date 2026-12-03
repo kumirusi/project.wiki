@@ -41,4 +41,7 @@ WBS - структурная декомпозиция проекта:
 Estimation - оценка задач:
 - https://github.com/kumirusi/project/wiki/Estimation
 
+Budget - расчет стоимости проекта:
+- https://github.com/kumirusi/project/wiki/Budget
+
 **Список участников:** Паничева, Кокшаров, Глазырин
